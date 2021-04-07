@@ -1,7 +1,7 @@
 # Channel Point Timeout Rewards - How To
 1. Start by creating a channel point reward in your dashboard 
 2. Require the user to enter text upon redeeming the reward.
-3. Connect the bot to the reward by using one of the commands below when redeeming the reward.
+3. Connect the bot to the reward by using one of the commands below _when redeeming the reward._
 
 ## Connect to the b - Examples
 * ``!add timeout600``  This will make the bot turn the reward into a 600s timeout reward. (*You can change the numbers after your own preference, but no spaces allowed.*)
