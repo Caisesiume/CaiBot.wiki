@@ -24,12 +24,12 @@ Read more about how to use it [**here.**](https://github.com/Caisesiume/CaiBot/w
 <img src="https://i.imgur.com/2sNIN1m.png" width="400" />
 
 ### New rewards
-* ``!add timeout600``  Adds a new timeout reward to the bot. timeout600 = timeout for 600s (10 min). 
+* ``!add reward timeout600``  Adds a new timeout reward to the bot. timeout600 = timeout for 600s (10 min). 
 
-* ``!add ban``  Adds a new reward to the bot. 
+* ``!add reward ban``  Adds a new reward to the bot. 
 
 ### Change an already existing reward
-* ``!edit ban`` Changes your reward into a ban reward. 
+* ``!edit reward ban`` Changes your reward into a ban reward. 
 
 
-* ``!edit timeout300`` Changes your reward into a 5min timeout reward. _Notice that there is no space between "timeout" and the number_
+* ``!edit reward timeout300`` Changes your reward into a 5min timeout reward. _Notice that there is no space between "timeout" and the number_
