@@ -13,12 +13,12 @@ Note: _You can always ask moderators for a refund if something didn't go as expe
 3. Connect the bot to the reward by using one of the commands below _when redeeming the reward._
 
 ### Connect to the bot - Examples
-* ``!add timeout600``  This will make the bot turn the reward into a 600s timeout reward. (*You can change the numbers after your own preference, but no spaces allowed.*)
-* ``!add ban``  This will make the bot turn the reward into a ban reward. 
+* ``!add reward timeout600``  This will make the bot turn the reward into a 600s timeout reward. (*You can change the numbers after your own preference, but no spaces allowed.*)
+* ``!add reward ban``  This will make the bot turn the reward into a ban reward. 
 
 ### Edit the connection - Examples
-* ``!edit ban`` Changes your reward into a ban reward. 
-* ``!edit timeout300`` Changes your reward into a 5min timeout reward. (*You can change the numbers after your own preference, but no spaces allowed.*)
+* ``!edit reward ban`` Changes your reward into a ban reward. 
+* ``!edit reward timeout300`` Changes your reward into a 5min timeout reward. (*You can change the numbers after your own preference, but no spaces allowed.*)
 
 ### Delete the connection
 If you want to remove the connection between the reward and the bot completely, then delete the Channel point reward and create a new one.
