@@ -1,0 +1,27 @@
+## <img src="https://static-cdn.jtvnw.net/badges/v1/3267646d-33f0-4b17-b3df-f923a41db1d0/1" width="22px" height="22px" /> Commands for Channel Moderators 
+
+The following commands can only be used when redeeming a reward by either the broadcaster or a moderator.
+
+## Channel points
+
+**Timeout rewards** - Using this type of reward you allow chatters to timeout each other out using channel points.
+
+**Ban rewards** - Using this type of reward you allow chatters to ban each other using channel points.
+
+Both of the rewards require [**this**](https://github.com/Caisesiume/CaiBot/wiki/Channel-Point-Rewards#how-the-reward-timeout-works) type of input when redeeming.
+
+<img src="https://i.imgur.com/53qDyxp.png" width="400"/>
+
+Read more about how to use it [**here.**](https://github.com/Caisesiume/CaiBot/wiki/Channel-Point-Rewards#how-the-reward-timeout-works)
+
+### New rewards
+* ``!add timeout600``  Adds a new timeout reward to the bot. timeout600 = timeout for 600s (10 min). 
+
+
+* ``!add ban``  Adds a new reward to the bot. 
+
+### Change an already existing reward
+* ``!edit ban`` Changes your reward into a ban reward. 
+
+
+* ``!edit timeout300`` Changes your reward into a 5min timeout reward. _Notice that there is no space between "timeout" and the number_
