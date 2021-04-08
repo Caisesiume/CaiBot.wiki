@@ -1,4 +1,4 @@
-# Channel Point Timeout Rewards 
+# <img src="https://i.imgur.com/Jks7wvm.png" width="30" height="30"/> Channel Point Timeout Rewards 
 ## How the reward timeout works
 There are two different ways to ban or time someone out with the reward.
 1. By @'ing the user you wanna timeout, you can add other text in the redemption.
