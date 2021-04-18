@@ -2,7 +2,27 @@
 
 ### Quicklinks
 
+* [Moderation filters](https://github.com/Caisesiume/CaiBot/wiki/Moderator-Commands#Moderation-Filters)
+
 * [Channel Points](https://github.com/Caisesiume/CaiBot/wiki/Moderator-Commands#Channel-points)
+
+## Moderation filters
+
+These commands can be used to modify the default settings of a filter.
+
+Find all `<filtername>` and all default settings on [<u>this page</u>](https://github.com/Caisesiume/CaiBot/wiki/Moderation-Filters#Filters)
+
+>Turn a filter on/off in a channel (true = enabled):
+>
+>`!editfilter <filtername> enabled <true/false>`
+
+>Make the filter ban the user (true = will ban user)
+>
+>`!editfilter <filtername> ban <true/false>`
+
+>Set the length of the timeout (max 1 209 600s):
+>
+>`!editfilter <filtername> timeout <number>`
 
 ## Channel points
 
@@ -24,12 +44,24 @@ Read more about how to use it [**here.**](https://github.com/Caisesiume/CaiBot/w
 <img src="https://i.imgur.com/2sNIN1m.png" width="400" />
 
 ### New rewards
-* ``!add reward timeout600``  Adds a new timeout reward to the bot. timeout600 = timeout for 600s (10 min). 
+>``!add reward timeout600``  
+>
+>Adds a new timeout reward to the bot. timeout600 = timeout for 600s (10 min). 
+>
+>_Notice that there is no space between "timeout" and the number_
 
-* ``!add reward ban``  Adds a new reward to the bot. 
+> ``!add reward ban``  
+>
+>Adds a new reward to the bot. 
 
 ### Change an already existing reward
-* ``!edit reward ban`` Changes your reward into a ban reward. 
+>``!edit reward ban`` 
+>
+>Changes your reward into a ban reward. 
 
 
-* ``!edit reward timeout300`` Changes your reward into a 5min timeout reward. _Notice that there is no space between "timeout" and the number_
+>``!edit reward timeout300`` 
+>
+>Changes your reward into a 5min timeout reward. 
+>
+>_Notice that there is no space between "timeout" and the number_
