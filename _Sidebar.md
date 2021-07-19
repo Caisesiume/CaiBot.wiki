@@ -4,5 +4,6 @@
 
 **Commands**
 
-* [Commands](https://github.com/Caisesiume/CaiBot/wiki/Commands)
-* [Moderation Commands](https://github.com/Caisesiume/CaiBot/wiki/Moderator-Commands)
+> * [Commands](https://github.com/Caisesiume/CaiBot/wiki/Commands)
+> * [Moderation Commands](https://github.com/Caisesiume/CaiBot/wiki/Moderator-Commands)
+>> * [Chat Nuke]()
