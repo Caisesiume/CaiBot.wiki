@@ -2,11 +2,11 @@
 
 ### Quicklinks
 
-* [Chat Nuke](https://github.com/Caisesiume/CaiBot/wiki/Moderator-Commands#Chat-Nuke)
+* [Chat Nuke](https://github.com/Caisesiume/CaiBot/wiki/Chat-Nuke)
 
-* [Moderation filters](https://github.com/Caisesiume/CaiBot/wiki/Moderator-Commands#Moderation-Filters)
+* [Moderation filters](https://github.com/Caisesiume/CaiBot/wiki/Moderation-Filters)
 
-* [Channel Points](https://github.com/Caisesiume/CaiBot/wiki/Moderator-Commands#Channel-points)
+* [Channel Points](https://github.com/Caisesiume/CaiBot/wiki/Channel-points)
 
 
 ## Moderation filters
