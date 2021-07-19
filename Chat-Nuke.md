@@ -10,7 +10,7 @@ The spam could be bots or just manual spam from users that moderators deem shoul
 
 Any moderator can use this command.
 
-Not sure how to use it? Check [Examples](https://github.com/Caisesiume/CaiBot/wiki/Chat-Nuke)
+Not sure how to use it? Check [Examples](https://github.com/Caisesiume/CaiBot/wiki/Chat-Nuke#examples)
 
 >``something``
 > 
