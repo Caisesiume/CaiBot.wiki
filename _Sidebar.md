@@ -8,6 +8,6 @@
 
   - [Moderation Commands](https://github.com/Caisesiume/CaiBot/wiki/Moderator-Commands):
 
-      - [Chat Nuke]()
+      - [Chat Nuke](https://github.com/Caisesiume/CaiBot/wiki/Chat-Nuke)
 
       - [Moderation Filters]()
