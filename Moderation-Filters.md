@@ -28,6 +28,36 @@ This filter will automatically time out people sending messages considered Ascii
 
 ***
 
+### FWord
+
+
+This filter handles messages including the F-word slur.
+
+*Default settings:*
+
+`enabled` Yes
+
+`ban` No
+
+`timeout` 86400 (24H)
+
+***
+
+### NWord
+
+
+This filter handles messages including the N-word slur.
+
+*Default settings:*
+
+`enabled` Yes
+
+`ban` Yes
+
+`timeout`0
+
+***
+
 ### Selfpromo
 
 _(New settings to allow/not allow subs to post coming soon)_
@@ -56,5 +86,3 @@ This filter handles messages from bots promoting follow/view botting etc.
 `ban` Yes
 
 `timeout` 0
-
-***
