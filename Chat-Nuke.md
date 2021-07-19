@@ -10,11 +10,21 @@ The spam could be bots or just manual spam from users that moderators deem shoul
 
 Any moderator can use this command.
 
-``something`` - a word/phrase that should be deleted from chat, can be a couple of connected words in bigger spam messages (max 50 characters). 
+Not sure how to use it? Check [Examples](https://github.com/Caisesiume/CaiBot/wiki/Chat-Nuke)
 
-``punishment`` - if ban, type **ban** otherwise type **amount of seconds** for a timeout.
+>``something``
+> 
+>a word/phrase that should be deleted from chat, can be a couple of connected words in bigger spam messages (max 50 characters). 
 
-``duration``- for how long time this word/phrase will be blacklisted in chat (in seconds). 
+>``punishment`` 
+>
+>type **ban** for the nuke to ban users.
+>
+>type **amount of seconds** for a timeout.
+
+>``duration``
+>
+>for how long time this word/phrase will be blacklisted in chat (in seconds). 
 
 ***
 
