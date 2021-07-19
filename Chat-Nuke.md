@@ -20,20 +20,19 @@ Any moderator can use this command.
 
 ### Examples:
 
-***
+Ban:
 
-```!nuke testing ban 300``` 
+>```!nuke testing ban 300``` 
+>
+>Nukes the word `testing` 
+>
+>A user who typed something **including the word** "testing" recently **or** types "testing" within 300s(5min) gets banned.
 
-Nukes the word `testing` 
+Timeout:
 
-A user who typed something **including the word** "testing" recently **or** types "testing" within 300s(5min) gets banned.
+>```!nuke testing this 600 300```
+>
+>Nukes the phrase `testing this` 
+>
+>A user who typed something **including the phrase** "testing this" recently **or** within 300s(5min) gets a 600s timeout (10min).
 
-***
-
-```!nuke testing this 600 300```
-
-Nukes the phrase `testing this` 
-
-A user who typed something **including the phrase** "testing this" recently **or** within 300s(5min) gets a 600s timeout (10min).
-
-***
