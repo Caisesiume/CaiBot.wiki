@@ -1,4 +1,5 @@
 # <img src="https://i.imgur.com/Jks7wvm.png" width="30" height="30"/> Channel Point Timeout Rewards 
+
 ## How the reward timeout works
 There are two different ways to ban or time someone out with the reward.
 1. By @'ing the user you wanna timeout, you can add other text in the redemption.
@@ -7,6 +8,9 @@ There are two different ways to ban or time someone out with the reward.
 Note: _You can always ask moderators for a refund if something didn't go as expected_
 
 ## How to create a reward
+
+_Are you a moderator? Look [here](https://github.com/Caisesiume/CaiBot/wiki/Channel-Points)_ 👀
+
 ###  How To Connect
 1. Start by creating a channel point reward in your dashboard 
 2. Require the user to enter text upon redeeming the reward.
