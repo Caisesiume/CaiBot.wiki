@@ -1,0 +1,41 @@
+## Channel points
+
+**Timeout rewards** - Using this type of reward you allow chatters to timeout each other out using channel points.
+
+**Ban rewards** - Using this type of reward you allow chatters to ban each other using channel points.
+
+Both of the rewards require [**this**](https://github.com/Caisesiume/CaiBot/wiki/Channel-Point-Rewards#how-the-reward-timeout-works) type of input when redeeming.
+
+<img src="https://i.imgur.com/53qDyxp.png" width="400"/>
+
+Read more about how to use it [**here.**](https://github.com/Caisesiume/CaiBot/wiki/Channel-Point-Rewards#how-the-reward-timeout-works)
+
+
+**The following commands can only be used by either the broadcaster or a moderator**
+
+**Use the commands when redeeming the reward like the image below**
+
+<img src="https://i.imgur.com/2sNIN1m.png" width="400" />
+
+### New rewards
+>``!add reward timeout600``  
+>
+>Adds a new timeout reward to the bot. timeout600 = timeout for 600s (10 min). 
+>
+>_Notice that there is no space between "timeout" and the number_
+
+> ``!add reward ban``  
+>
+>Adds a new reward to the bot. 
+
+### Change an already existing reward
+>``!edit reward ban`` 
+>
+>Changes your reward into a ban reward. 
+
+
+>``!edit reward timeout300`` 
+>
+>Changes your reward into a 5min timeout reward. 
+>
+>_Notice that there is no space between "timeout" and the number_
