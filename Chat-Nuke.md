@@ -1,3 +1,5 @@
+Not sure how to use the nuke command? _Check [Examples](https://github.com/Caisesiume/CaiBot/wiki/Chat-Nuke#examples)_
+
 ### Use case: 
 
 The nuke command is intended to be used by moderators to easily fight unwanted spam in the chat. 
@@ -9,8 +11,6 @@ The spam could be bots or just manual spam from users that moderators deem shoul
 ### `!nuke <something> <punishment> <duration>`
 
 Any moderator can use this command.
-
-Not sure how to use it? Check [Examples](https://github.com/Caisesiume/CaiBot/wiki/Chat-Nuke#examples)
 
 >``something``
 > 
