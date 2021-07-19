@@ -1,8 +1,8 @@
-**Setup**
+### Setup
 
 * [Channel point Rewards](https://github.com/Caisesiume/CaiBot/wiki/Channel-Point-Rewards)
 
-**Commands**
+### Commands
 
   - [Commands](https://github.com/Caisesiume/CaiBot/wiki/Commands)
 
