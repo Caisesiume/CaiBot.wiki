@@ -10,4 +10,4 @@
 
       - [Chat Nuke](https://github.com/Caisesiume/CaiBot/wiki/Chat-Nuke)
 
-      - [Moderation Filters]()
+      - [Moderation Filters](https://github.com/Caisesiume/CaiBot/wiki/Moderation-Filters)
